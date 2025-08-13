@@ -1,0 +1,15 @@
+[
+	
+	{
+		"email":"users@example.com",
+		"password":"Qwert@123",
+		"product":"ZARA COAT 3",
+		"country":"india"
+	},
+	{
+		"email":"poi@example.com",
+		"password":"Abc@12345",
+		"product":"IPHONE 13 PRO",
+		"country":"india"
+	}
+]
